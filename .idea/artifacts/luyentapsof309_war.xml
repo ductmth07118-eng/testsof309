@@ -1,0 +1,14 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="luyentapsof309:war">
+    <output-path>$PROJECT_DIR$/target</output-path>
+    <properties id="maven-jee-properties">
+      <options>
+        <module>luyentapsof309</module>
+        <packaging>war</packaging>
+      </options>
+    </properties>
+    <root id="archive" name="luyentapsof309-1.0-SNAPSHOT.war">
+      <element id="artifact" artifact-name="luyentapsof309:war exploded" />
+    </root>
+  </artifact>
+</component>
